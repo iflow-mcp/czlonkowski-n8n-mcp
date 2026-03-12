@@ -1,5 +1,5 @@
 {
-  "name": "n8n-mcp",
+  "name": "@iflow-mcp/czlonkowski-n8n-mcp",
   "version": "2.36.1",
   "description": "Integration between n8n workflow automation and Model Context Protocol (MCP)",
   "main": "dist/index.js",
@@ -12,7 +12,7 @@
     }
   },
   "bin": {
-    "n8n-mcp": "./dist/mcp/index.js"
+    "iflow-mcp_czlonkowski-n8n-mcp": "./dist/mcp/index.js"
   },
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
